@@ -1,3 +1,0 @@
-# TB toolbox
-
-see README
