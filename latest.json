@@ -1,7 +1,1 @@
-{
-  "code": 75,
-  "name": "10.14",
-  "url": "https://aka.doubaocdn.com/s/ZuRN8PhgxP",
-  "notes": "应用详情页新增一键拆弹：撤悬浮窗+断自启+摘无障碍+杀进程，另加一键冻结",
-  "at": "2026-12-26"
-}
+{"code":112,"name":"10.51","url":"https://tbtoolbox-okay-marlin-d9g6o27nka53486c1.webapps.tcloudbase.com/TB_Toolbox_v10.51.apk","notes":"更新通道接入腾讯云 CloudBase（主通道），Tiana/GitHub 为备用；含 10.50 全部功能","at":"2026-12-26"}
