@@ -1,7 +1,7 @@
 {
-  "code": 63,
-  "name": "10.2",
-  "url": "https://aka.doubaocdn.com/s/DK2UWZPP5i",
-  "notes": "第十二代不靠Shizuku也能报警：盯Shizuku生死，断了立即告警并记下前台应用",
+  "code": 64,
+  "name": "10.3",
+  "url": "https://aka.doubaocdn.com/s/Y1XSv57UZF",
+  "notes": "减少误报：熄屏或在设置界面里断开只记账不弹告警，记录恢复时间与累计次数",
   "at": "2026-12-26"
 }
