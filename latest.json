@@ -1,7 +1,7 @@
 {
-  "code": 62,
-  "name": "10.1",
-  "url": "https://aka.doubaocdn.com/s/w1fLUCp6yb",
-  "notes": "第十二代改成防被偷关：护盾盯无线调试开关，被关时记下凶手并告警，可一键重新打开",
+  "code": 63,
+  "name": "10.2",
+  "url": "https://aka.doubaocdn.com/s/DK2UWZPP5i",
+  "notes": "第十二代不靠Shizuku也能报警：盯Shizuku生死，断了立即告警并记下前台应用",
   "at": "2026-12-26"
 }
