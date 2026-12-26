@@ -1,1 +1,1 @@
-{"code":133,"name":"10.72","url":"https://tbtoolbox-okay-marlin-d9g6o27nka53486c1.webapps.tcloudbase.com/TB_Toolbox_v10.72.apk","notes":"修 bug：极限操作「⑧ 改屏幕 DPI」不再能填 888 这种离谱值 —— 限制 240~640，填超了当场拒绝重开弹窗\n改 DPI 加了保险：改完弹 10 秒倒计时，期间点「保留这个 DPI」才生效，不点自动 wm density reset 复原（再也不怕把界面挤坏）\n新增 ㉖ 字体大小（小 0.85 / 标准 1.0 / 大 1.15 / 超大 1.3）和 ㉗ 恢复字体大小（font_scale，不用 root）","at":"2026-12-26"}
+{"code":134,"name":"10.72","url":"https://tbtoolbox-okay-marlin-d9g6o27nka53486c1.webapps.tcloudbase.com/Fangsuoji_Toolbox_v10.72.apk","notes":"稳定性优化与细节修复","at":"2026-12-26"}
