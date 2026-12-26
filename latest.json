@@ -1,7 +1,7 @@
 {
-  "code": 72,
-  "name": "10.11",
-  "url": "https://aka.doubaocdn.com/s/uUN0q3uHVH",
-  "notes": "防锁机补 shell 兜底：无障碍没开也能读顶层应用；自造样本走顶层直接拦；护盾每分钟自动复活；体检页显示 心跳/无障碍/Shizuku/顶层 四项",
+  "code": 73,
+  "name": "10.12",
+  "url": "https://aka.doubaocdn.com/s/6gWagUjIV5",
+  "notes": "去反应迟滞：拆分快慢两个循环，0.5秒一轮只盯顶层应用立即拦，重活降到8秒；同一应用反复盖从60秒冷却改8秒",
   "at": "2026-12-26"
 }
