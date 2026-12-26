@@ -1,7 +1,7 @@
 {
-  "code": 74,
-  "name": "10.13",
-  "url": "https://aka.doubaocdn.com/s/wcAtqQLG1M",
-  "notes": "改事件驱动：屏幕一换窗口立刻判，不等轮询；快循环 500ms->150ms；样本包出现几百毫秒内弹救援",
+  "code": 75,
+  "name": "10.14",
+  "url": "https://aka.doubaocdn.com/s/ZuRN8PhgxP",
+  "notes": "应用详情页新增一键拆弹：撤悬浮窗+断自启+摘无障碍+杀进程，另加一键冻结",
   "at": "2026-12-26"
 }
