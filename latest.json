@@ -1,7 +1,7 @@
 {
-  "code": 58,
-  "name": "9.7",
-  "url": "https://aka.doubaocdn.com/s/Jb9RZIy6VE",
-  "notes": "演练结果页修正：拦住自己时明确显示演练成功，不再提示撤无障碍/卸载自己；救援页不反复重弹",
+  "code": 57,
+  "name": "9.6",
+  "url": "https://aka.doubaocdn.com/s/9Nq9ehV0Y5",
+  "notes": "防锁机演练场：全屏硬盖 + 整屏悬浮覆盖，当场判定护盾有没有拦住",
   "at": "2026-12-26"
 }
