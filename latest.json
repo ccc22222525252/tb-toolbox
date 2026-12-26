@@ -1,7 +1,7 @@
 {
-  "code": 64,
-  "name": "10.3",
-  "url": "https://aka.doubaocdn.com/s/Y1XSv57UZF",
-  "notes": "减少误报：熄屏或在设置界面里断开只记账不弹告警，记录恢复时间与累计次数",
+  "code": 65,
+  "name": "10.4",
+  "url": "https://aka.doubaocdn.com/s/D2XXFzrY1a",
+  "notes": "新增用Shizuku直接打开本应用无障碍：写enabled_accessibility_services并置accessibility_enabled=1",
   "at": "2026-12-26"
 }
