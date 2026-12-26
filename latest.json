@@ -1,7 +1,7 @@
 {
-  "code": 66,
-  "name": "10.5",
-  "url": "https://aka.doubaocdn.com/s/HScq2zONsd",
-  "notes": "防锁屏体检页顶部新增无障碍状态条与Shizuku一键开按钮",
+  "code": 67,
+  "name": "10.6",
+  "url": "https://aka.doubaocdn.com/s/ObXvH5hihx",
+  "notes": "修演练不认：无障碍每2.5秒自己轮询窗口，第一代演练不再依赖前台包名，未识别时显示窗口画像",
   "at": "2026-12-26"
 }
