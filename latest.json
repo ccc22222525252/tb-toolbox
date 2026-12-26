@@ -1,7 +1,7 @@
 {
-  "code": 65,
-  "name": "10.4",
-  "url": "https://aka.doubaocdn.com/s/D2XXFzrY1a",
-  "notes": "新增用Shizuku直接打开本应用无障碍：写enabled_accessibility_services并置accessibility_enabled=1",
+  "code": 66,
+  "name": "10.5",
+  "url": "https://aka.doubaocdn.com/s/HScq2zONsd",
+  "notes": "防锁屏体检页顶部新增无障碍状态条与Shizuku一键开按钮",
   "at": "2026-12-26"
 }
