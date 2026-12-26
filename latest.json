@@ -1,7 +1,7 @@
 {
-  "code": 67,
-  "name": "10.6",
-  "url": "https://aka.doubaocdn.com/s/ObXvH5hihx",
-  "notes": "修演练不认：无障碍每2.5秒自己轮询窗口，第一代演练不再依赖前台包名，未识别时显示窗口画像",
+  "code": 68,
+  "name": "10.7",
+  "url": "https://aka.doubaocdn.com/s/eQ9AH1jh6u",
+  "notes": "防锁机三路冗余：事件+轮询+护盾主动敲；无障碍缺席时用shell读顶层Activity",
   "at": "2026-12-26"
 }
