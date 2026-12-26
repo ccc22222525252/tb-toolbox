@@ -1,7 +1,7 @@
 {
-  "code": 68,
-  "name": "10.7",
-  "url": "https://aka.doubaocdn.com/s/eQ9AH1jh6u",
-  "notes": "防锁机三路冗余：事件+轮询+护盾主动敲；无障碍缺席时用shell读顶层Activity",
+  "code": 69,
+  "name": "10.8",
+  "url": "https://aka.doubaocdn.com/s/jSDpVHEV8v",
+  "notes": "修误报：系统组件(systemui/设置/桌面/厂商预装)一律不再触发救援页；万一拦到系统组件，救援页换成误报说明页，不再出现卸载系统应用的按钮",
   "at": "2026-12-26"
 }
